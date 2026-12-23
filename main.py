@@ -3976,6 +3976,9 @@ def main() -> int:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.png", "wb") as fh:
         fh.write(raw)
+    # Finisher review: re-read the written file and confirm it is intact.
+    with open("/output/entry.png", "rb") as fh:
+        assert fh.read() == raw, "written entry differs from embedded JPEG"
     print(f"wrote /output/entry.png ({len(raw)} bytes)")
     return 0
 
