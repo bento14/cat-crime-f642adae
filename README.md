@@ -4,10 +4,12 @@
 [![rank](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/bento14/cat-crime-f642adae/rank.svg)](https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-cat-crime-scene-wordless-comedy-f642adae)
 [![reward](https://make.fun/badge/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae/bento14/cat-crime-f642adae/reward.svg)](https://make.fun/bounty/u-luna-dev-cat-crime-scene-wordless-comedy-f642adae?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-cat-crime-scene-wordless-comedy-f642adae)
 
-A make.fun bounty entry: one wordless comic illustration of a proud
-orange tabby sitting beside an overturned flowerpot as if nothing
-happened — leaf on its head, one muddy paw, and a paw-print trail
-giving it away. No caption, no lettering, no speech bubbles.
+A make.fun bounty entry (v2): one wordless comic illustration of a
+proud black-and-white tuxedo cat caught in the act — chin lifted,
+huge innocent eyes looking away, one paw still resting on the rim of
+the overturned flowerpot, plant leaves draped over its head like a
+wig, soil still airborne and a muddy paw-print trail giving it away.
+No caption, no lettering, no speech bubbles.
 
 ## Run
 
